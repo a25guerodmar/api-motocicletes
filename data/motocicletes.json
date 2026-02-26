@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "marca": "Moto 1 Actualizada",
+    "model": "cbr 2020",
+    "any": 2022
+  },
+  {
+    "id": 2,
+    "marca": "Kawasaki",
+    "model": "cbr 2020",
+    "any": 2022
+  },
+  {
+    "id": 3,
+    "marca": "Honda",
+    "model": "cbr 600rr",
+    "any": 2020
+  }
+]
